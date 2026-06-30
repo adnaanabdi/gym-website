@@ -1,0 +1,879 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Heebo:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    /* waxay ka saaraysaa scrolka, contetigaaga wixii ka baxsan */
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 69.375rem;
+    margin-inline: auto;
+}
+
+/* ======================== */
+/* hero section */
+/* ======================== */
+.hero {
+    height: 100dvh;
+    position: relative;
+}
+
+.hero .overlay {
+    background-color: rgba(33, 37, 41, 0.4);
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.hero video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    inset: 0;
+    z-index: -1;
+}
+
+.hero .hero-content {
+    height: calc(100% - 5rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero .hero-content h3 {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.hero .hero-content h2 {
+    color: white;
+    font-size: 5.25rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.hero .hero-content h2 span {
+    color: #ed563b;
+}
+
+.btn {
+    background-color: #ed563b;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    text-transform: uppercase;
+    padding: 0.8rem 1.3rem;
+    font-weight: 100;
+    text-decoration: none;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: all .3s;
+
+}
+
+.btn:hover {
+    background-color: #f67a64;
+}
+
+/* ======================== */
+/* header */
+/* ======================== */
+header {
+    height: 5rem;
+    background-color: rgba(33, 37, 41, 0.617);
+    display: flex;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+/* desktop header */
+.desktop-header {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .desktop-header .logo {
+    text-transform: uppercase;
+    color: white;
+    font-weight: 900;
+    font-size: 2.5rem;
+    text-decoration: none;
+}
+
+header .desktop-header .logo:hover {
+    cursor: pointer;
+}
+
+header .desktop-header .logo span {
+    color: #ed563b;
+}
+
+.desktop-header .nav-links {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 2rem;
+}
+
+.desktop-header .nav-links li {
+    list-style: none;
+}
+
+.desktop-header .nav-links li a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.desktop-header .nav-links li a:hover {
+    color: #ed563b;
+    cursor: pointer;
+}
+
+.desktop-header .nav-links li .btn {
+    background-color: #ed563b;
+    padding: 1rem 1rem;
+}
+
+.desktop-header .nav-links li .btn:hover {
+    background-color: rgb(255, 255, 255);
+}
+
+/* mobile header */
+.mobile-header {
+    display: none;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+/* ======================== */
+/* choose program section */
+/* ======================== */
+.choose-program {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-block: 5rem;
+}
+
+/* title of programs and classes*/
+.program-title {
+    max-width: 33.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-block: 5rem;
+    gap: 1rem;
+}
+
+.program-title h2 {
+    font-size: 1.8rem;
+    color: #232d39;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 800;
+}
+
+.program-title h2 span {
+    color: #ed563b;
+}
+
+.program-title p {
+    font-size: 0.875rem;
+    line-height: 1.5625rem;
+    color: #7a7a7a;
+    text-align: center;
+}
+
+/* programs */
+.choose-program .programs {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.choose-program .programs .program {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+}
+
+.choose-program .programs .program .content h2 {
+    font-size: 1.1875rem;
+    font-weight: 600;
+    letter-spacing: 0.25px;
+    text-transform: capitalize;
+    color: #232d39;
+}
+
+.choose-program .programs .program .content p {
+    font-size: 0.875rem;
+    color: #7a7a7a;
+    line-height: 1.5625rem;
+}
+
+.choose-program .programs .program .content a {
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.82rem;
+    color: #ed563b;
+    font-weight: 500;
+    text-transform: uppercase;
+
+}
+
+.choose-program .programs .program .content p span {
+    color: #007bff;
+}
+
+/* ======================== */
+/* wider part */
+/* ======================== */
+.wider-part {
+    height: 26.25rem;
+    background: url(https://templatemo.com/templates/templatemo_548_training_studio/assets/images/cta-bg.jpg) center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-block: 7rem;
+}
+
+.wider-part .wider {
+    height: 11.25;
+    max-width: 57.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.wider-part .wider h2 {
+    color: white;
+    font-size: 2.25rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.wider-part .wider h2 span {
+    color: #ed563b;
+}
+
+.wider-part .wider p {
+    color: white;
+    font-size: 1rem;
+    line-height: 1.5625rem;
+    text-align: center;
+    font-weight: 400;
+}
+
+/* ======================== */
+/* our classes */
+/* ======================== */
+.our-classes {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-block: 5rem;
+}
+
+/* classes list */
+.our-classes .classes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+}
+
+.our-classes .classes .class-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.our-classes .classes .class-list .lists {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: white;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    padding: 1.875rem;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.our-classes .classes .class-list .lists a {
+    text-align: left;
+    text-decoration: none;
+    color: #232d39;
+    text-transform: capitalize;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    font-size: 1.1875rem;
+}
+
+.our-classes .classes .class-list .lists a:hover {
+    color: #ed563b;
+    cursor: pointer;
+}
+
+.our-classes .classes .class-list .btn {
+    border-radius: 5px;
+    padding: 1.25rem 1.8875rem;
+    text-transform: capitalize;
+    font-size: 1.1875rem;
+    font-weight: 600;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+/* content */
+.class-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.3rem;
+}
+
+.class-content img {
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.class-content h4 {
+    font-size: 1.4375rem;
+    font-weight: 700;
+    color: #232d39;
+    letter-spacing: 0.5px;
+    text-transform: capitalize;
+}
+
+.class-content p {
+    font-size: 0.875rem;
+    color: #7a7a7a;
+    text-align: left;
+    font-weight: 400;
+}
+
+/* ======================== */
+/* Table part */
+/* ======================== */
+.table-back {
+    height: 66.4375rem;
+    background: url(https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg) center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-block: 5rem;
+}
+
+.table-back .table-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.table-back .table-cont .program-title h2,
+p {
+    color: white;
+}
+
+.table-back .table-cont .program-title p {
+    color: white;
+}
+
+.table-back .table-cont .table .days {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.table-back .table-cont .table .days a {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.table-back .table-cont .table .days .active {
+    color: #ed563b;
+}
+
+.table-back .table-cont .table .days span {
+    color: white;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+/* table */
+.table {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table td {
+    border: 1px solid white;
+    padding: 2.5rem;
+    text-align: center;
+    height: 6.25rem;
+    color: white;
+    text-transform: capitalize;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+
+}
+
+/* ======================== */
+/* expert trainers */
+/* ======================== */
+.trainers {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-block: 5rem;
+    height: auto;
+}
+
+.training-boxes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.large-box {
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.2);
+}
+
+.training-boxes .large-box .boxes {
+    display: flex;
+    flex-direction: column;
+    margin: 10%;
+    gap: 1rem;
+}
+
+.training-boxes .large-box .boxes img {
+    width: 100%;
+    border-radius: 5px;
+    object-fit: cover;
+}
+
+.training-boxes .large-box .boxes h4 {
+    font-size: 1.1875rem;
+    color: #232d39;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+    text-align: left;
+    line-height: 1.2;
+    text-transform: capitalize;
+}
+
+.training-boxes .large-box .boxes span {
+    font-size: 0.8125rem;
+    color: #ed563b;
+    font-weight: 500;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.training-boxes .large-box .boxes p {
+    font-size: 0.875rem;
+    color: #7a7a7a;
+    font-weight: 400;
+    text-align: left;
+    line-height: 1.5625rem;
+}
+
+.training-boxes .large-box .boxes .icons {
+    display: flex;
+    gap: 0.7rem;
+}
+
+.training-boxes .large-box .boxes .icons a {
+    text-decoration: none;
+    color: black;
+}
+
+.training-boxes .large-box .boxes .icons a:hover {
+    color: #ed563b;
+    cursor: pointer;
+}
+
+/* ======================== */
+/* map and form */
+/* ======================== */
+.map-form {
+    display: flex;
+}
+
+.map-form iframe {
+    width: 50%;
+    height: 37.625rem;
+}
+
+.map-form .form {
+    width: 50%;
+    height: 37.625rem;
+    background: url(https://templatemo.com/templates/templatemo_548_training_studio/assets/images/contact-bg.jpg) center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.map-form .form form {
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    height: 75%;
+    margin-block: auto;
+    margin-inline: auto;
+    background-color: white;
+    border-radius: 5px;
+    gap: 2.125rem;
+    padding: 3rem;
+}
+
+.map-form .form form .row {
+    display: flex;
+    gap: 2rem;
+    width: 100%;
+}
+
+.map-form .form form input {
+    width: 100%;
+    height: 3rem;
+    border: 1px solid #ddd;
+    padding-inline: 0.75rem;
+    font: inherit;
+    line-height: 3rem;
+    color: #232d39;
+}
+
+.map-form .form form textarea {
+    width: 100%;
+    height: 10.5rem;
+    border: 1px solid #ddd;
+    padding: 0.75rem;
+    resize: none;
+    font-weight: 200;
+    font: inherit;
+    color: #232d39;
+}
+
+.map-form .form form .btn {
+    align-self: flex-start;
+    padding: 0.9rem 1.25rem;
+    font-size: 0.8125rem;
+}
+
+textarea:focus,
+input:focus {
+    outline: none;
+}
+
+/* ======================== */
+/* map and form */
+/* ======================== */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 5.5rem;
+    margin-top: 1rem;
+}
+
+footer p {
+    color: #232d39;
+    font-size: 0.8125rem;
+    font-weight: 400;
+    text-align: center;
+
+}
+
+footer p span {
+    color: #ed563b;
+}
+
+/* ======================================================================== */
+/* =============================== mobile ================================= */
+/* ======================================================================== */
+@media (max-width:760px) {
+    .desktop-header {
+        display: none;
+    }
+
+    /* mobile header */
+    header {
+        height: 5rem;
+        background-color: rgb(255, 255, 255);
+        display: flex;
+        align-items: center;
+        box-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    .mobile-header {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    header .mobile-header .mob-logo {
+        text-transform: uppercase;
+        color: rgb(0, 0, 0);
+        font-weight: 900;
+        font-size: 1.9rem;
+        text-decoration: none;
+    }
+
+    header .desktop-header .logo:hover {
+        cursor: pointer;
+    }
+
+    header .mobile-header .mob-logo span {
+        color: #ed563b;
+    }
+
+    .hamburger {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+        font-weight: lighter;
+    }
+
+
+    .hamburger i[data-visible="true"] {
+        display: block;
+    }
+
+    .hamburger i[data-visible="false"] {
+        display: none;
+    }
+
+    /* mobile menu */
+    .mobile-menu {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        top: 5rem;
+        background-color: rgb(255, 255, 255);
+        border-top: 1px solid rgba(4, 4, 4, 0.4);
+        transform: translateX(-50%);
+        left: 50%;
+    }
+
+    .mobile-menu[data-visible="false"] {
+        transform: translateX(100%);
+    }
+
+    .mobile-menu .nav-links {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .mobile-menu .nav-links li {
+        list-style: none;
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .mobile-menu .nav-links li a {
+        width: 100%;
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+        font-weight: 300;
+        font-size: 1rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.65);
+        padding-block: 1rem;
+    }
+
+    .mobile-menu .nav-links li .btn {
+        color: white;
+        font-weight: 500;
+        font-size: 0.8rem;
+    }
+
+    /* hero */
+
+    .hero .hero-content h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero .hero-content h2 {
+        font-size: 4.5rem;
+    }
+
+    /* ======================== */
+    /* choose program section */
+    /* ======================== */
+    .choose-program .programs {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    /* ======================== */
+    /* wider part */
+    /* ======================== */
+    .wider-part {
+        height: 30rem;
+    }
+
+    .wider-part .wider p {
+        margin-inline: 1rem;
+    }
+
+    /* ======================== */
+    /* our classes */
+    /* ======================== */
+    .our-classes .classes {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        width: 100%;
+    }
+
+    .our-classes .classes .class-list .lists {
+        padding: 1.25rem;
+    }
+
+    .our-classes .classes .class-list .lists a {
+        min-width: 0;
+        font-size: 1rem;
+    }
+
+    .our-classes .classes .class-list .btn {
+        padding-inline: 1rem;
+        font-size: 1rem;
+    }
+
+    .class-content img {
+        width: 100%;
+    }
+
+    /* ======================== */
+    /* table */
+    /* ======================== */
+    .table-back {
+        height: auto;
+        min-height: 42rem;
+        padding-block: 5rem;
+    }
+
+    .table {
+        width: 100%;
+    }
+
+    .table-back .table-cont .table .days {
+        flex-wrap: wrap;
+        row-gap: 0.4rem;
+        column-gap: 0.6rem;
+        width: 100%;
+    }
+
+    table {
+        table-layout: fixed;
+        width: 100%;
+    }
+
+    table td {
+        padding: 1rem 0.35rem;
+        height: 4.4rem;
+        line-height: 1rem;
+        overflow-wrap: anywhere;
+    }
+
+    /* ======================== */
+    /* expert trainers */
+    /* ======================== */
+    .training-boxes {
+        grid-template-columns: 1fr;
+    }
+
+    /* ======================== */
+    /* form */
+    /* ======================== */
+    .map-form {
+        flex-direction: column;
+    }
+
+    .map-form iframe,
+    .map-form .form {
+        width: 100%;
+    }
+
+    .map-form .form form {
+        width: 85%;
+        padding: 2rem;
+    }
+
+    .map-form .form form .row {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    /* ======================== */
+    /* map and form */
+    /* ======================== */
+   
+}
